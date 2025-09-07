@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="author" content="Patric Varis">
+  <meta name="description" content="WKP1">
+  <link rel="stylesheet" href="asettelu.css" type="text/css">
+  <script src="sivu.js" defer></script>
+  <title>Bonsai</title>
+</head>
+<body>
+  <header>
+    <div class="logo-title">
+      <img src="img/BondaiLogo.png" alt="logo" width="130" height="130">
+      <p>Bonsai</p>
+    </div>
+
+    <div class="nav-actions">
+      <ul class="nav-list">
+        <li>Menu</li>
+        <li>About us</li>
+        <li>Contact</li>
+      </ul>
+      <button id="logIn1">Log in</button>
+    </div>
+
+    <div class="dropdown">
+      <button class="dropdown-button">☰ Menu</button>
+      <div class="dropdown-content">
+        <a href="#menu">Menu</a>
+        <a href="#about">About us</a>
+        <a href="#contact">Contact</a>
+        <a href="#login" id="logInDropdown">Log in</a>
+      </div>
+    </div>
+
+    <dialog id="user">
+      <form method="POST">
+        <label>Name:</label>
+        <input class="form" type="text" id="userName" name="userName" minlength="3" placeholder="Name" required title="Syötteen täytyy sisältää vähintään 3 kirjainta">
+        <div class="input-error-space"></div>
+
+        <label>Email:</label>
+        <input class="form" type="email" id="email" name="email" placeholder="Email" required pattern=".+@metropolia.fi" title="Käytä @metropolia.fi">
+        <div class="input-error-space"></div>
+
+        <label>Password:</label>
+        <input class="form" type="password" id="password" name="password" minlength="5" placeholder="Password" required pattern=".*[0-9].*" title="Vähintään 5 merkkiä ja vähintään 1 numero">
+        <div class="input-error-space"></div>
+      </form>
+
+      <div id="formbuttons">
+        <button class="formbut" id="logIn">Log in</button>
+        <button class="formbut" id="cancel">Cancel</button>
+      </div>
+    </dialog>
+  </header>
+
+  <div class="container">
+    <h1>
+      Welcome to <span id="Name">Bonsai</span>
+      <span class="SmallLogo">
+        <img src="img/BondaiLogo.png" alt="logo" width="50" height="50">
+      </span>
+    </h1>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores, 
+      a expedita quam sit officia necessitatibus consequuntur molestiae 
+      recusandae quibusdam dolor qui dicta temporibus iste, rerum amet 
+      est ipsa atque blanditiis. Lorem ipsum dolor sit amet consectetur 
+      adipisicing elit. Quas molestiae magni, quo fugit, sit facilis 
+      natus culpa hic aperiam dignissimos sed? Eius facere ab unde aperiam 
+      odit totam ad quo!
+    </p>
+  </div>
+
+  <footer>
+    <p>© 2025 Patric Varis</p>
+  </footer>
+</body>
+</html>
